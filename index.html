@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Value Proposition Canvas - Document Request System</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .canvas-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+        
+        .header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .canvas-main {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 800px;
+        }
+        
+        .customer-profile {
+            background: #f8f9fa;
+            border-right: 3px solid #e9ecef;
+        }
+        
+        .value-proposition {
+            background: #ffffff;
+        }
+        
+        .section-header {
+            padding: 25px 30px;
+            border-bottom: 2px solid #dee2e6;
+        }
+        
+        .section-header h2 {
+            margin: 0;
+            font-size: 1.8em;
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .icon {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+        
+        .customer-icon {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+        }
+        
+        .value-icon {
+            background: linear-gradient(135deg, #27ae60, #229954);
+            color: white;
+        }
+        
+        .section-content {
+            padding: 30px;
+        }
+        
+        .subsection {
+            margin-bottom: 35px;
+        }
+        
+        .subsection h3 {
+            color: #34495e;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+        }
+        
+        .item-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .item-list li {
+            background: white;
+            margin: 12px 0;
+            padding: 15px 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-left: 4px solid #3498db;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .item-list li:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+        
+        .value-proposition .item-list li {
+            border-left-color: #27ae60;
+            background: #f8fff9;
+        }
+        
+        .customer-profile .item-list li {
+            background: #ffffff;
+        }
+        
+        .item-title {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .item-description {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        
+        .fit-indicator {
+            position: absolute;
+            top: 50%;
+            right: -15px;
+            transform: translateY(-50%);
+            background: #f39c12;
+            color: white;
+            padding: 10px;
+            border-radius: 50%;
+            font-size: 20px;
+            z-index: 10;
+        }
+        
+        @media (max-width: 768px) {
+            .canvas-main {
+                grid-template-columns: 1fr;
+            }
+            
+            .customer-profile {
+                border-right: none;
+                border-bottom: 3px solid #e9ecef;
+            }
+            
+            .section-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="canvas-container">
+        <div class="header">
+            <h1>Value Proposition Canvas</h1>
+            <p>Barangay Document Request System</p>
+        </div>
+        
+        <div class="canvas-main">
+            <!-- Customer Profile Section -->
+            <div class="customer-profile">
+                <div class="section-header">
+                    <h2>
+                        <span class="icon customer-icon">👥</span>
+                        Customer Profile
+                    </h2>
+                </div>
+                
+                <div class="section-content">
+                    <div class="subsection">
+                        <h3>Customer Jobs</h3>
+                        <ul class="item-list">
+                            <li>
+                                <div class="item-title">Obtain barangay clearance for employment</div>
+                                <div class="item-description">Need valid clearance certificate for job applications and background checks</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Get residency certificates for various purposes</div>
+                                <div class="item-description">Required for school enrollment, business permits, loan applications</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Apply for indigency certificates</div>
+                                <div class="item-description">Needed for healthcare assistance, educational scholarships, legal aid</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Process business clearance requests</div>
+                                <div class="item-description">Required documentation for starting or renewing local businesses</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Track application status</div>
+                                <div class="item-description">Monitor progress of submitted requests and know when documents are ready</div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="subsection">
+                        <h3>Pains</h3>
+                        <ul class="item-list">
+                            <li>
+                                <div class="item-title">Long waiting times at barangay hall</div>
+                                <div class="item-description">Hours spent queuing, especially during peak periods</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Limited office hours</div>
+                                <div class="item-description">Cannot apply outside of 8AM-5PM weekdays due to work conflicts</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Multiple trips required</div>
+                                <div class="item-description">First trip to apply, second to follow up, third to claim document</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Unclear requirements and processes</div>
+                                <div class="item-description">Not knowing what documents to bring or how long processing takes</div>
+                            </li>
+                            <li>
+                                <div class="item-title">No application tracking</div>
+                                <div class="item-description">Cannot check status without visiting the office personally</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Risk of document loss or damage</div>
+                                <div class="item-description">Physical documents can be misplaced or damaged during processing</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Transportation costs and time</div>
+                                <div class="item-description">Expenses and time lost traveling to/from barangay hall multiple times</div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="subsection">
+                        <h3>Gains</h3>
+                        <ul class="item-list">
+                            <li>
+                                <div class="item-title">Fast and efficient service</div>
+                                <div class="item-description">Quick processing and minimal waiting time</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Convenient access anytime</div>
+                                <div class="item-description">Ability to apply and check status 24/7 from anywhere</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Transparent process</div>
+                                <div class="item-description">Clear requirements, fees, and timeline information upfront</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Reduced travel and costs</div>
+                                <div class="item-description">Fewer trips to barangay hall saves time and money</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Digital receipts and tracking</div>
+                                <div class="item-description">Email confirmations and real-time status updates</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Secure document handling</div>
+                                <div class="item-description">Digital copies and secure processing reduce risk of loss</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Value Proposition Section -->
+            <div class="value-proposition">
+                <div class="section-header">
+                    <h2>
+                        <span class="icon value-icon">💎</span>
+                        Value Proposition
+                    </h2>
+                </div>
+                
+                <div class="section-content">
+                    <div class="subsection">
+                        <h3>Products & Services</h3>
+                        <ul class="item-list">
+                            <li>
+                                <div class="item-title">Online application portal</div>
+                                <div class="item-description">Web and mobile platform for submitting document requests</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Digital document processing system</div>
+                                <div class="item-description">Automated workflow for reviewing and approving applications</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Real-time tracking dashboard</div>
+                                <div class="item-description">Live status updates and progress monitoring for all applications</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Appointment scheduling system</div>
+                                <div class="item-description">Book specific time slots for document pickup and verification</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Digital payment integration</div>
+                                <div class="item-description">Online fee payment through GCash, PayMaya, and banking</div>
+                            </li>
+                            <li>
+                                <div class="item-title">SMS/Email notification service</div>
+                                <div class="item-description">Automatic updates on application status and pickup reminders</div>
+                            </li>
+                            <li>
+                                <div class="item-title">Digital document verification</div>
+                                <div class="item-description">QR codes and blockchain technology for authenticity verification</div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="subsection">
+                        <h3>Pain Relievers</h3>
+                        <ul class="item-list">
+                            <li>
+                                <div class="item-title"><span class="highlight">24/7 online application</span></div>
+                                <div class="item-description">Apply anytime, eliminating office hour limitations and work conflicts</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Eliminate long queues</span></div>
+                                <div class="item-description">Online processing reduces crowding and waiting times at barangay hall</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Reduce trips to 1 pickup visit</span></div>
+                                <div class="item-description">Complete application online, only visit once for document collection</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Clear requirements checklist</span></div>
+                                <div class="item-description">Step-by-step guide showing exactly what documents and info are needed</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Real-time status tracking</span></div>
+                                <div class="item-description">Always know where your application stands without calling or visiting</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Secure digital storage</span></div>
+                                <div class="item-description">Cloud backup prevents document loss and enables quick reprocessing if needed</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Scheduled appointments</span></div>
+                                <div class="item-description">Book pickup time slots to avoid crowds and guarantee service</div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="subsection">
+                        <h3>Gain Creators</h3>
+                        <ul class="item-list">
+                            <li>
+                                <div class="item-title"><span class="highlight">3x faster processing</span></div>
+                                <div class="item-description">Automated workflows reduce processing time from 5-7 days to 1-3 days</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Mobile-first design</span></div>
+                                <div class="item-description">Optimized for smartphones, accessible anywhere with internet connection</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Transparent pricing & timeline</span></div>
+                                <div class="item-description">Upfront fee calculation and accurate completion estimates</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Save 75% on travel costs</span></div>
+                                <div class="item-description">Reduce multiple trips to single pickup visit, saving time and transportation</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Email & SMS confirmations</span></div>
+                                <div class="item-description">Digital receipts and proactive notifications for peace of mind</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Bank-level security</span></div>
+                                <div class="item-description">256-bit encryption and fraud protection for sensitive personal data</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Multi-language support</span></div>
+                                <div class="item-description">Interface available in Filipino, English, and local dialects</div>
+                            </li>
+                            <li>
+                                <div class="item-title"><span class="highlight">Digital document verification</span></div>
+                                <div class="item-description">QR codes allow instant authenticity verification by employers/agencies</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </div>
+</body>
+</html>
